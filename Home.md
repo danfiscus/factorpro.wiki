@@ -1,5 +1,4 @@
 <img src="https://c2.staticflickr.com/6/5581/15097180770_1aac5717c8_b.jpg"></img>
-<h1 style="color: #005aff;">Factor Pro</h1>
 <body>
 <h1>Factor Pro</h1>
 <h3>The Math Homework Helper that Went Too Far...</h3>
