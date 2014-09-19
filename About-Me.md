@@ -17,3 +17,6 @@ I secretly have Windows 98 installed on my MacBook Pro, but keep it on the hush-
 It's really stupid. You don't want to see it. Just trust me...
 ### Other Stuff
 I'm totally not a robot, despite what those who know me might lead you to believe...
+
+# About Chris King
+Nothing is known about him. Also maybe nothing is unknown to him.
