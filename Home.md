@@ -11,8 +11,7 @@
 <button type="button"><a href="https://www.dropbox.com/s/6vxbad4kebx0xgi/main?dl=1">Mac OS X</a></button><br />
 <button type="button"><a href="https://www.dropbox.com/s/tocs0rctfv7so4o/factorpro.exe?dl=1">Microsoft Windows</a></button><br />
 <button type="button"><a href="https://c4.staticflickr.com/4/3910/15260951586_4d61ee6268.jpg">Macrohard Doors, MS-Dos, Windows 3.1</a></button><br />
-[Chrome OS, Chromium OS](https://ideone.com/sW2hk2)
-<script src="http://ideone.com/e.js/sW2hk2" type="text/javascript" ></script>
+<button type="button">Chromium/Chrome OS? NO. Get a real computer!</button>
 <h3>Credits</h3>
 <h5 style="text-align: center;">Creator, Organizer</h5>
 <p style="text-align: center;">Dan Fiscus</p>
