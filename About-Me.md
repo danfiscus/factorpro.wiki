@@ -9,7 +9,7 @@ I know at least the basics of...
 5. C++
 6. Bash
 ### Reviews of me
-> "You're a creative genuis, there's really no other way to word it."
+"You're a creative genuis, there's really no other way to word it.">
 -Nate (Yes, he really said this.)
 ### Secrets
 I secretly have Windows 98 installed on my MacBook Pro, but keep it on the hush-hush.
