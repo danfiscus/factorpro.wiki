@@ -1,0 +1,1 @@
+<p style="font-size: 10pt;"> Have a nice day. Don't punch nerds, they'll retaliate on your smartphone. Copyright © 2014 Dan Fiscus </p>
