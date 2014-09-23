@@ -7,4 +7,4 @@
 [Dan's Email](mailto:dafiscuscoder@gmail.com)<br />
 _In order to bypass my spam filter, the subject of your email must be "CODE" (without the quotation marks) or else I will not see it._
 ### Bored? Don't be!
-[Our Favorite Boredom-Buster](theuselessweb.com)
+[Our Favorite Boredom-Buster](http:theuselessweb.com)
