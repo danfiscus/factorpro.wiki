@@ -11,7 +11,8 @@
 ![Open With](http://i.imgur.com/BjKQ7U4.png)<br />
 Done!<br />
 ![Running](http://i.imgur.com/Z5lnHMQ.png)<br />
+
 ### Linux, Windows
-1. Coming soon.
+Coming soon.
 ### Tips
 * To see all factors, enter `-1` when asked `"How many factors do you want listed?"`
